@@ -1,0 +1,15 @@
+{
+  "name": "backendforge",
+  "version": "1.0.0",
+  "description": "a backend practice project",
+  "keywords": [
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "ram saran",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev" : "node index.js"
+  }
+}
